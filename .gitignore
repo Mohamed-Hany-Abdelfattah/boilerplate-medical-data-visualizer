@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+catplot.png
+heatmap.png
